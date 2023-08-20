@@ -1,0 +1,1 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.analyticsinsight.net%2F7-benefits-of-data-science-that-can-benefit-your-business%2F&psig=AOvVaw0_PQbipORSqKWdlU3hURwl&ust=1692625703408000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCMC6lqCw64ADFQAAAAAdAAAAABAE)Welcome to the EDA-on-Data-Science-Job-Salaries wiki!
